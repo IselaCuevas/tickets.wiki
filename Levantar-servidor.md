@@ -1,6 +1,6 @@
 # Introducción
 
-Este archivo te guiará en la instalación y configuración de todos los servicios necesarios para poder hospedar el Sistema de Ventas Legacy junto con su Base de Datos.
+Este archivo te guiará en l instalación y configuración de todos los servicios necesarios para poder hospedar el Sistema de Ventas Legacy junto con su Base de Datos.
 
 Se asume que empezarás a trabajar con una instalación fresca de Fedora Server 21, no debe de tener instaladas aplicaciones adicionales o paquetes de aplicaciones.
 
