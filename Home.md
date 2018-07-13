@@ -1,3 +1,3 @@
 Welcome to the Bajaferries wiki!
 
-Levantar servidor ventas desde 0.
+[Servidor ventas desde 0](https://github.com/IselaCuevas/tickets/wiki/Levantar-servidor)
