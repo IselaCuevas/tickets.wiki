@@ -1,3 +1,3 @@
-Welcome to the Bajaferries wiki!
+##Welcome to the Bajaferries wiki!
 
-[Servidor ventas desde 0](https://github.com/IselaCuevas/tickets/wiki/Levantar-servidor)
+Hola, aquí es dónde estaremos documentando la manera de resolver los tickets más frecuentes siguiendo algunas sencillas reglas.
